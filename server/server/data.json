@@ -1,0 +1,209 @@
+{
+  "users": [
+    {
+      "name": "Madhvendra",
+      "email": "madhvendrarao2408@gmail.com",
+      "password_hash": "$2a$10$UnDmH.oJGQRqZY2mKFoFDeTreX0r98BVga2B2wcoKhrLtg7zsrMJC",
+      "role": "admin",
+      "position": "HR",
+      "department": "HR",
+      "id": 1
+    },
+    {
+      "name": "Suyas",
+      "email": "madhvendrarao2004@gmail.com",
+      "password_hash": "$2a$10$UU46uMunaY56y7aDSEtr0uNqMSZdmWEZjAvAfxl37sFVq3KnIEIli",
+      "role": "employee",
+      "position": "Data Analytics",
+      "department": "Data Science",
+      "id": 2
+    },
+    {
+      "name": "Nikhil",
+      "email": "madhvendra.2226cs110@kiet.edu",
+      "password_hash": "$2a$10$/Ljo3kviCNGCwgV5s6GOkevnytUDpRlxPZt0HmZmp4g4gAn0BF8bO",
+      "role": "employee",
+      "position": "Web Developer",
+      "department": "Development",
+      "id": 3
+    },
+    {
+      "name": "Gulshan",
+      "email": "Gulshan@gmail.com",
+      "password_hash": "$2a$10$g8Mhl81v1Tw9dpSp6F8NzuUuvegzatYbMY.IfRI1NyTIzA0/2GyeO",
+      "role": "admin",
+      "position": "Manager",
+      "department": "Finance",
+      "id": 4
+    }
+  ],
+  "teams": [
+    {
+      "id": 1,
+      "name": "Employee_Management_project_Team"
+    },
+    {
+      "id": 2,
+      "name": "Web Project Team",
+      "owner_id": 1
+    }
+  ],
+  "task_assignees": [
+    {
+      "task_id": 2,
+      "user_id": 2
+    },
+    {
+      "task_id": 4,
+      "user_id": 3
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Analyse Data",
+      "description": "Analyse Raw Data",
+      "priority": "High",
+      "due_date": "2025-10-15",
+      "created_by": 1,
+      "team_id": null,
+      "status": "Pending",
+      "id": 1,
+      "ended_at": null
+    },
+    {
+      "title": "Analyse Data",
+      "description": "Analyse Raw Data",
+      "priority": "High",
+      "due_date": "2025-10-15",
+      "created_by": 1,
+      "team_id": null,
+      "status": "Completed",
+      "id": 2,
+      "ended_at": "2025-09-17T12:12:02.294Z"
+    },
+    {
+      "title": "Create Responsive Website",
+      "description": "Create a Responsive Website of Employee_Management",
+      "priority": "High",
+      "due_date": "2025-11-15",
+      "created_by": 1,
+      "team_id": 1,
+      "status": "In Progress",
+      "id": 3
+    },
+    {
+      "title": "E-Commerce Web",
+      "description": "Create  E-Commerce Web",
+      "priority": "Medium",
+      "due_date": "2025-10-20",
+      "created_by": 4,
+      "team_id": null,
+      "status": "In Progress",
+      "id": 4
+    }
+  ],
+  "files": [
+    {
+      "task_id": 2,
+      "uploaded_by": 1,
+      "uploaded_by_role": "admin",
+      "original_name": "ADHAR_CARD (1).jpg",
+      "mime_type": "image/jpeg",
+      "file_path": "1757930937076-55526423.jpg",
+      "id": 1,
+      "created_at": "2025-09-15T10:08:57.079Z"
+    },
+    {
+      "task_id": 2,
+      "uploaded_by": 2,
+      "uploaded_by_role": "employee",
+      "original_name": "Employee-Task-Management-System.pdf",
+      "mime_type": "application/pdf",
+      "file_path": "1757930978775-813547258.pdf",
+      "id": 2,
+      "created_at": "2025-09-15T10:09:38.787Z",
+      "suggestion": {
+        "message": "Do correction in dashboard",
+        "status": "correction",
+        "type": "Do correction",
+        "by_admin_id": 1,
+        "at": "2025-09-15T20:41:53.185Z"
+      }
+    },
+    {
+      "task_id": 3,
+      "uploaded_by": 1,
+      "uploaded_by_role": "admin",
+      "original_name": "rihikesh.jpg",
+      "mime_type": "image/jpeg",
+      "file_path": "1757948701565-404747358.jpg",
+      "id": 3,
+      "created_at": "2025-09-15T15:05:01.576Z"
+    },
+    {
+      "task_id": 3,
+      "uploaded_by": 2,
+      "uploaded_by_role": "employee",
+      "original_name": "Modern Home Amidst Lush Greens.png",
+      "mime_type": "image/png",
+      "file_path": "1757948778220-988520107.png",
+      "id": 4,
+      "created_at": "2025-09-15T15:06:18.246Z",
+      "suggestion": {
+        "message": "Update Feateures of Dashboard",
+        "status": "correction",
+        "type": "Update Features",
+        "by_admin_id": 1,
+        "at": "2025-09-15T17:51:10.810Z"
+      }
+    },
+    {
+      "task_id": 3,
+      "uploaded_by": 3,
+      "uploaded_by_role": "employee",
+      "original_name": "Certificate_SQL Essential Training.pdf",
+      "mime_type": "application/pdf",
+      "file_path": "1757948837563-694529196.pdf",
+      "id": 5,
+      "created_at": "2025-09-15T15:07:17.565Z"
+    },
+    {
+      "task_id": 4,
+      "uploaded_by": 4,
+      "uploaded_by_role": "admin",
+      "original_name": "PREM NARYAN SINGH_Resume.pdf",
+      "mime_type": "application/pdf",
+      "file_path": "1758346141832-887522559.pdf",
+      "id": 6,
+      "created_at": "2025-09-20T05:29:01.838Z"
+    },
+    {
+      "task_id": 4,
+      "uploaded_by": 3,
+      "uploaded_by_role": "employee",
+      "original_name": "NPTEL_RECIPT.pdf",
+      "mime_type": "application/pdf",
+      "file_path": "1758346268180-816231976.pdf",
+      "id": 7,
+      "created_at": "2025-09-20T05:31:08.184Z"
+    }
+  ],
+  "team_members": [
+    {
+      "team_id": 1,
+      "user_id": 2
+    },
+    {
+      "team_id": 1,
+      "user_id": 3
+    },
+    {
+      "team_id": 2,
+      "user_id": 2
+    },
+    {
+      "team_id": 2,
+      "user_id": 3
+    }
+  ]
+}

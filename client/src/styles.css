@@ -1,0 +1,200 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-neutral-100 min-h-screen;
+  background-attachment: fixed;
+}
+
+.card {
+  @apply bg-slate-800/80 backdrop-blur-sm border border-slate-700/50 rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300;
+}
+
+.card:hover {
+  @apply border-slate-600/70 transform scale-[1.02];
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-6 py-3 font-medium transition-all duration-300 transform hover:scale-105 active:scale-95;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 text-white shadow-lg hover:shadow-blue-500/25;
+}
+
+.btn-secondary {
+  @apply bg-slate-700/50 hover:bg-slate-600/50 text-slate-200 border border-slate-600/50 hover:border-slate-500/50;
+}
+
+.btn-success {
+  @apply bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-500 hover:to-emerald-500 text-white shadow-lg hover:shadow-green-500/25;
+}
+
+.btn-danger {
+  @apply bg-gradient-to-r from-red-600 to-pink-600 hover:from-red-500 hover:to-pink-500 text-white shadow-lg hover:shadow-red-500/25;
+}
+
+.btn-warning {
+  @apply bg-gradient-to-r from-yellow-600 to-orange-600 hover:from-yellow-500 hover:to-orange-500 text-white shadow-lg hover:shadow-yellow-500/25;
+}
+
+.input {
+  @apply w-full bg-slate-800/60 backdrop-blur-sm border border-slate-700/50 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 transition-all duration-300 text-slate-100 placeholder-slate-400;
+}
+
+.input:focus {
+  @apply bg-slate-800/80;
+}
+
+.badge {
+  @apply inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition-all duration-300;
+}
+
+.badge-pending {
+  @apply bg-yellow-500/20 text-yellow-300 border border-yellow-500/30;
+}
+
+.badge-progress {
+  @apply bg-blue-500/20 text-blue-300 border border-blue-500/30;
+}
+
+.badge-completed {
+  @apply bg-green-500/20 text-green-300 border border-green-500/30;
+}
+
+.badge-failed {
+  @apply bg-red-500/20 text-red-300 border border-red-500/30;
+}
+
+.badge-high {
+  @apply bg-red-500/20 text-red-300 border border-red-500/30;
+}
+
+.badge-medium {
+  @apply bg-yellow-500/20 text-yellow-300 border border-yellow-500/30;
+}
+
+.badge-low {
+  @apply bg-green-500/20 text-green-300 border border-green-500/30;
+}
+
+.stat-card {
+  @apply card p-6 text-left hover:bg-slate-700/60 transition-all duration-300 cursor-pointer;
+}
+
+.stat-card:hover {
+  @apply transform scale-105 shadow-2xl;
+}
+
+.stat-card.active {
+  @apply ring-2 ring-blue-500/50 bg-blue-500/10;
+}
+
+.task-card {
+  @apply card p-6 hover:bg-slate-700/60 transition-all duration-300;
+}
+
+.task-card:hover {
+  @apply transform scale-[1.02] shadow-xl;
+}
+
+.clickable {
+  @apply cursor-pointer hover:opacity-80 transition-opacity duration-200;
+}
+
+.non-clickable {
+  @apply cursor-default;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent;
+}
+
+.glass-effect {
+  @apply bg-slate-800/40 backdrop-blur-md border border-slate-700/30;
+}
+
+.modal-overlay {
+  @apply fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4;
+}
+
+.modal-content {
+  @apply glass-effect rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto;
+}
+
+.icon-button {
+  @apply p-2 rounded-lg hover:bg-slate-700/50 transition-colors duration-200 clickable;
+}
+
+.status-indicator {
+  @apply w-3 h-3 rounded-full;
+}
+
+.status-pending {
+  @apply bg-yellow-400 shadow-yellow-400/50;
+}
+
+.status-progress {
+  @apply bg-blue-400 shadow-blue-400/50;
+}
+
+.status-completed {
+  @apply bg-green-400 shadow-green-400/50;
+}
+
+.status-failed {
+  @apply bg-red-400 shadow-red-400/50;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-800/50;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-600/50 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-500/70;
+}
+
+/* Animation keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+
